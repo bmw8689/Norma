@@ -1,6 +1,6 @@
 # Multi-Level Normalization: Layered Reasoning Methods for Long Context
 
-> Author: Chen Weihua (陈伟华)
+> Author: Norma (陈伟华)
 > A layered reasoning methodology for large-model long-context handling: instead of endlessly enlarging the context window, mimic the human brain's "small working memory + large memory warehouse + on-demand retrieval" — fast first, precise later, compute layer by layer, unify everything.
 
 [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
@@ -30,7 +30,7 @@ This repository presents two long-context methods built on the **Multi-Level Nor
 
 ## Core Idea: Multi-Level Normalization
 
-The **Chen Weihua (陈伟华) Multi-Level Normalization** principles:
+The **Norma (陈伟华) Multi-Level Normalization** principles:
 
 - **Small bytes set the direction**: a compact compressed summary (small bytes) quickly sets the direction and frames the reasoning before it drifts.
 - **Large bytes supply the detail**: raw long content stays in the warehouse; details are pulled only when needed.
@@ -174,10 +174,10 @@ Mitigations:
 
 ## License
 
-This repository contains original concepts by Chen Weihua (陈伟华), released under [CC BY-NC 4.0 (Attribution-NonCommercial)](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
+This repository contains original concepts by Norma (陈伟华), released under [CC BY-NC 4.0 (Attribution-NonCommercial)](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
 
-- Allowed: non-commercial reading, citation, and study; credit "Chen Weihua (陈伟华)" when citing.
+- Allowed: non-commercial reading, citation, and study; credit "Norma (陈伟华)" when citing.
 - Not allowed: commercial use, commercial adaptation, commercial redistribution without separate authorization.
 - Commercial use requires separate written authorization from the author.
 
-> Multi-Level Normalization, Gist Compression, and Detective-Style Layered Correlation are original concepts of Chen Weihua (陈伟华). Please credit the source when referencing.
+> Multi-Level Normalization, Gist Compression, and Detective-Style Layered Correlation are original concepts of Norma (陈伟华). Please credit the source when referencing.
