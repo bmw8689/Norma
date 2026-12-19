@@ -30,7 +30,7 @@ This repository presents two long-context methods built on the **Multi-Level Nor
 
 ## Core Idea: Multi-Level Normalization
 
-The **Chen Weihua Multi-Level Normalization** principles:
+The **Chen Weihua (陈伟华) Multi-Level Normalization** principles:
 
 - **Small bytes set the direction**: a compact compressed summary (small bytes) quickly sets the direction and frames the reasoning before it drifts.
 - **Large bytes supply the detail**: raw long content stays in the warehouse; details are pulled only when needed.
@@ -174,10 +174,10 @@ Mitigations:
 
 ## License
 
-This repository contains original concepts by Chen Weihua, released under [CC BY-NC 4.0 (Attribution-NonCommercial)](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
+This repository contains original concepts by Chen Weihua (陈伟华), released under [CC BY-NC 4.0 (Attribution-NonCommercial)](https://creativecommons.org/licenses/by-nc/4.0/deed.en).
 
-- Allowed: non-commercial reading, citation, and study; credit "Chen Weihua" when citing.
+- Allowed: non-commercial reading, citation, and study; credit "Chen Weihua (陈伟华)" when citing.
 - Not allowed: commercial use, commercial adaptation, commercial redistribution without separate authorization.
 - Commercial use requires separate written authorization from the author.
 
-> Multi-Level Normalization, Gist Compression, and Detective-Style Layered Correlation are original concepts of Chen Weihua. Please credit the source when referencing.
+> Multi-Level Normalization, Gist Compression, and Detective-Style Layered Correlation are original concepts of Chen Weihua (陈伟华). Please credit the source when referencing.
